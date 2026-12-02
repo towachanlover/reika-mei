@@ -57,107 +57,107 @@ btw mình không tiếp những người gatekeep Towa.
 ———————————————————————————
 Dưới này là một số fdom mình ưa chuộng gần đây:
 
- | Nochim
-Homicipher
-Magical DeathPair
-Okegom
-Jibaku Shounen Hanako-Kun 
-Vanitas No Carte 
-Gokurakugai  
-Genshin Impact
-Honkai Star Rail
-The Summer Hikaru Died
-Dr. Stone
-Shiguang Dailiren
-Saihate Station
-Racheldrawsthis games
-ZENO remake
-The coffin of Andy and Leyley
-Danganronpa
-Slow Damage
-Dramatical Murder
-Togainu No Chi
+ | Nochim,
+Homicipher,
+Magical DeathPair,
+Okegom,
+Jibaku Shounen Hanako-Kun ,
+Vanitas No Carte ,
+Gokurakugai  ,
+Genshin Impact,
+Honkai Star Rail,
+The Summer Hikaru Died,
+Dr. Stone,
+Shiguang Dailiren,
+Saihate Station,
+Racheldrawsthis games,
+ZENO remake,
+The coffin of Andy and Leyley,
+Danganronpa,
+Slow Damage,
+Dramatical Murder,
+Togainu No Chi,
 (còn 2 game nhà ni trôn chi rêu chx có tgian cày, sẽ cày + đu trong tương lai)
-OMORI
-AOT
-Itigokuruiza
-Collar x Malice
-You and me and her
-Saya no Uta
-Magical Girl Witch Trial
-Sakura No Uta
-Room No 9
-Hashihime of the Old Book Town 
+OMORI,
+AOT,
+Itigokuruiza,
+Collar x Malice,
+You and me and her,
+Saya no Uta,
+Magical Girl Witch Trial,
+Sakura No Uta,
+Room No 9,
+Hashihime of the Old Book Town ,
 |...
 ———————————————————————————
 | Danh sách bias nè |
-Zio
-Violet
-Santiago
-Ren
-Enma (013-014)
-Mr Chopped 
-Mr Scarlettella
-Barokuro
-Giginose
-Merloa
-Ivlis
-Idate
-Wadanohara
-Licorice
-Syakesan
-Kcalb
-Cheng Xiaoshi
-Vein
-Anaxa
-Dan Heng
-Flins
-Gen
-Suika
-Hanako 
-Akane
-Noé
-Mikhail
-Shion
-Rody
-Vincent 
-Bok-su
-Fuyu
-Maeno
-Andrew
-Kokichi
-Shuichi
-Korekiyo
-Towa
-Rei 
-Fujieda
-Eiji
-Aoba
-Noiz
-Clear
-Sly Blue
-Sunny 
-Basil
-Hero
-Armin
-Mikasa 
-Historia
-Levi
-Akira
-Keisuke
-Kau
-Takumi
-Ren
-Mineo 
-Kei
-Miyuki
-Aoi
-Saya
-Ema
-Hiro
-Naoya
-Kei
-Daichi
+Zio,
+Violet,
+Santiago,
+Ren,
+Enma (013-014),
+Mr Chopped ,
+Mr Scarlettella,
+Barokuro,
+Giginose,
+Merloa,
+Ivlis,
+Idate,
+Wadanohara,
+Licorice,
+Syakesan,
+Kcalb,
+Cheng Xiaoshi,
+Vein,
+Anaxa,
+Dan Heng,
+Flins,
+Gen,
+Suika,
+Hanako ,
+Akane,
+Noé,
+Mikhail,
+Shion,
+Rody,
+Vincent ,
+Bok-su,
+Fuyu,
+Maeno,
+Andrew,
+Kokichi,
+Shuichi,
+Korekiyo,
+Towa,
+Rei ,
+Fujieda,
+Eiji,
+Aoba,
+Noiz,
+Clear,
+Sly Blue,
+Sunny ,
+Basil,
+Hero,
+Armin,
+Mikasa ,
+Historia,
+Levi,
+Akira,
+Keisuke,
+Kau,
+Takumi,
+Ren,
+Mineo ,
+Kei,
+Miyuki,
+Aoi,
+Saya,
+Ema,
+Hiro,
+Naoya,
+Kei,
+Daichi,
 Tamamori,
  ...
 ———————————————————————————
@@ -173,4 +173,5 @@ Otp - SataIvlis , FrozeYosa , SalOrda , HanaNene , GuangShi, SaiOuma, SaiMatsu, 
 
 Notp - Allchar, Allmain, MadaTowa, MinkAoba, VirusAobaTrip, KauAkira - AkiraKau (BigNotp của tui, phát hiện có người ship là tui block ngay) , . . . ( Như trên)
 ———————————————————————————
+uh tui sẽ up bản eng sau hâzzz
 # reika-mei
